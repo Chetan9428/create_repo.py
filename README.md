@@ -8,7 +8,7 @@ os.system("git remote add origin https://github.com/Chetan9428/create_repo.py")
 
 
 os.system("git add .")
-os.system('git commit -m "Updated project files"')
+os.system('git commit -m "First repo"')
 
 
 os.system("git push -u origin main")
