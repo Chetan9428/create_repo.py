@@ -4,7 +4,7 @@ import os
 os.system("git init")
 
 
-os.system("git remote add origin https://github.com/username/project.git")
+os.system("git remote add origin https://github.com/Chetan9428/create_repo.py")
 
 
 os.system("git add .")
